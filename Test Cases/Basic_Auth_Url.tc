@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Basic_Auth_Url</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3966d68b-3ce5-496b-b91d-2467ac6abf0f</testCaseGuid>
+</TestCaseEntity>
